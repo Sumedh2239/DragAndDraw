@@ -77,6 +77,7 @@ public class BoxDrawingView extends View {
         }
         Log.i(TAG, action + " at x=" + current.x +
                 ", y=" + current.y);
+        Log.i(TAG,"Something to commt");
         return true;
 
     }
